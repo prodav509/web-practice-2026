@@ -1,1 +1,81 @@
-// ваш код
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: var(--bg-2);
+}
+.header__inner {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  height: var(--header-height);
+  gap: 20px;
+}
+.logo { display: inline-flex; align-items: center; gap: 10px; font-size: 22px; font-weight: 800; width: fit-content; }
+.logo__icon {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  background: var(--accent);
+  border-radius: 6px;
+  color: var(--bg);
+  font-size: 20px;
+  font-weight: 900;
+}
+.nav { display: flex; align-items: center; gap: 26px; }
+.nav__link { font-size: 14px; color: var(--muted); transition: color .2s; }
+.nav__link:hover, .nav__link.is-active { color: var(--accent); }
+.nav__link.is-active { font-weight: 700; }
+.header__tag { justify-self: end; font-size: 11px; letter-spacing: .13em; color: var(--muted); white-space: nowrap; }
+.burger, .menu-overlay { display: none; }
+@media (max-width: 640px) {
+  .header__inner { display: flex; gap: 10px; }
+  .logo { font-size: 20px; gap: 7px; }
+  .logo__icon { width: 28px; height: 28px; }
+  .header__tag { margin-left: auto; font-size: 9px; letter-spacing: .08em; }
+  .burger {
+    display: block;
+    position: relative;
+    flex: 0 0 40px;
+    height: 40px;
+    border-radius: 8px;
+    background: var(--card);
+    color: var(--accent);
+    z-index: 2;
+  }
+  .burger::before, .burger::after, .burger__line {
+    content: "";
+    position: absolute;
+    left: 11px;
+    right: 11px;
+    height: 2px;
+    border-radius: 2px;
+    background: currentColor;
+    transition: transform .2s, top .2s, opacity .2s;
+  }
+  .burger::before { top: 13px; }
+  .burger__line { top: 19px; }
+  .burger::after { top: 25px; }
+  .burger--active::before { top: 19px; transform: rotate(45deg); }
+  .burger--active::after { top: 19px; transform: rotate(-45deg); }
+  .burger--active .burger__line { opacity: 0; }
+  .nav {
+    display: none;
+    position: fixed;
+    top: var(--header-height);
+    left: 0;
+    right: 0;
+    background: var(--bg-2);
+    padding: 18px var(--container-offset);
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    z-index: 2;
+    border-bottom: 1px solid var(--line);
+  }
+  .nav.menu--active { display: flex; }
+  .nav__link { padding: 14px 0; font-size: 16px; }
+  .nav.menu--active ~ .menu-overlay { display: block; position: fixed; inset: var(--header-height) 0 0; background: rgba(0, 0, 0, .6); z-index: 1; }
+}
