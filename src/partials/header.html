@@ -1,3 +1,18 @@
 <header class="header">
-  <div class="container"></div>
+  <div class="container header__inner">
+    <a class="logo" href="#home" aria-label="GAMER — главная">
+      <span class="logo__icon" aria-hidden="true">G</span>
+      <span class="logo__text">GAMER</span>
+    </a>
+    <nav class="nav" id="main-menu" data-menu aria-label="Основное меню">
+      <a href="#home" class="nav__link is-active" data-menu-item aria-current="location">Главная</a>
+      <a href="#reviews" class="nav__link" data-menu-item>Обзоры игр</a>
+      <a href="#calendar" class="nav__link" data-menu-item>Календарь игр</a>
+    </nav>
+    <span class="header__tag">ИГРОВОЙ ЖУРНАЛ</span>
+    <button class="burger btn-reset" type="button" data-burger aria-label="Открыть меню" aria-expanded="false" aria-controls="main-menu">
+      <span class="burger__line"></span>
+    </button>
+    <div class="menu-overlay" data-menu-overlay aria-hidden="true"></div>
+  </div>
 </header>
