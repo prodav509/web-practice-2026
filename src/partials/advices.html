@@ -1,0 +1,57 @@
+<section class="advices">
+  <div class="container">
+    <div class="advices__head">
+      <div>
+        <p class="eyebrow">ГАЙДЫ GAMER</p>
+        <h2 class="section-title">Игровые советы</h2>
+      </div>
+      <span class="advices__hint">Листайте по горизонтали →</span>
+    </div>
+
+    <div class="advices__slider" id="advices-slider" data-advices-slider tabindex="0" aria-label="Игровые советы: прокручиваемые карточки">
+      <article class="advice-card">
+        <div class="advice-card__image">
+          <img src="img/gamer/minecraft.svg" alt="Minecraft" />
+        </div>
+        <div class="advice-card__body">
+          <p class="advice-card__label">01 / MINECRAFT</p>
+          <h3 class="advice-card__title">Первая ночь</h3>
+          <p class="advice-card__text">
+            До заката собери дерево и сделай верстак. Затем построй укрытие и освети его факелами.
+          </p>
+        </div>
+      </article>
+
+      <article class="advice-card">
+        <div class="advice-card__image">
+          <img src="img/gamer/terraria.svg" alt="Terraria" />
+        </div>
+        <div class="advice-card__body">
+          <p class="advice-card__label">02 / TERRARIA</p>
+          <h3 class="advice-card__title">Первое подземелье</h3>
+          <p class="advice-card__text">
+            Найди вход в пещеру, поставь факелы и собери руду. Не спускайся слишком глубоко без оружия и аптечек.
+          </p>
+        </div>
+      </article>
+    </div>
+
+    <input
+      class="advices__scrollbar"
+      type="range"
+      min="0"
+      max="100"
+      step="1"
+      value="0"
+      data-advices-scrollbar
+      aria-label="Прокрутка игровых советов"
+      aria-controls="advices-slider"
+      hidden
+    >
+
+    <div class="advices__footer">
+      <span class="advices__count">2 совета</span>
+      <span class="advices__hint advices__hint--bottom">Листайте →</span>
+    </div>
+  </div>
+</section>
