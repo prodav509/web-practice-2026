@@ -9,7 +9,7 @@ document.addEventListener('DOMContentLoaded', () => {
   activeNav({
     headerSelector: '.header',
     navSelector: '.nav__link',
-    sectionIds: ['home', 'reviews', 'calendar']
+    sectionIds: ['home', 'top-games', 'news', 'reviews', 'calendar']
   });
 
   initAdvicesSlider();
