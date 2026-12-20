@@ -12,10 +12,24 @@
   height: var(--header-height);
   gap: 20px;
 }
-.logo { display: inline-flex; align-items: center; gap: 10px; font-size: 22px; font-weight: 800; width: fit-content; }
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+  width: fit-content;
+  font-size: 22px;
+  font-weight: 800;
+  line-height: 1;
+  white-space: nowrap;
+}
 .logo__icon {
-  display: grid;
-  place-items: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  line-height: 1;
+  padding-top: 2px;
   width: 30px;
   height: 30px;
   background: var(--accent);
