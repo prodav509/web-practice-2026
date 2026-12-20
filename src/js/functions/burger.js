@@ -4,7 +4,7 @@
   const overlay = document.querySelector('[data-menu-overlay]');
   if (!burger || !menu) return;
 
-  const mobile = window.matchMedia('(max-width: 640px)');
+  const mobile = window.matchMedia('(max-width: 960px)');
 
   function setOpen(open) {
     burger.classList.toggle('burger--active', open);
