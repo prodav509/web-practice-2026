@@ -1,12 +1,20 @@
-// если вы хотите использовать sass-переменные - удалите root
-// colors
 :root {
-  // base
-  --font-family: "Open Sans", sans-serif;
-  --content-width: 1170px;
-  --container-offset: 15px;
-  --container-width: calc(var(--content-width) + (var(--container-offset) * 2));
-
-  // colors
-  --light-color: #fff;
+  --bg: #120f1f;
+  --bg-2: #1b1530;
+  --card: #231b3d;
+  --card-top: #3b2a4a;
+  --accent: #c8f05a;
+  --text: #f7f5ff;
+  --muted: #b1a8ca;
+  --line: rgba(255, 255, 255, 0.08);
+  --container-width: 1200px;
+  --container-offset: 24px;
+  --header-height: 64px;
+  --font-family: "Inter", "Muller", Arial, sans-serif;
+}
+@media (max-width: 640px) {
+  :root {
+    --container-offset: 18px;
+    --header-height: 60px;
+  }
 }
