@@ -85,3 +85,11 @@
 // };
 
 // validateForms('.form-1', rules1, afterForm);
+
+// _components.js
+
+// Бургер-меню (файл сам навешивает обработчики через data-атрибуты)
+import './functions/burger.js';
+
+// disable-scroll / enable-scroll подключаются внутри burger.js,
+// отдельно их импортировать не нужно, если burger.js уже делает это.
