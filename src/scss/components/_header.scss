@@ -38,13 +38,13 @@
   font-size: 20px;
   font-weight: 900;
 }
-.nav { display: flex; align-items: center; gap: 26px; }
+.nav { display: flex; align-items: center; gap: clamp(14px, 1.8vw, 26px); }
 .nav__link { font-size: 14px; color: var(--muted); transition: color .2s; }
 .nav__link:hover, .nav__link.is-active { color: var(--accent); }
 .nav__link.is-active { font-weight: 700; }
 .header__tag { justify-self: end; font-size: 11px; letter-spacing: .13em; color: var(--muted); white-space: nowrap; }
 .burger, .menu-overlay { display: none; }
-@media (max-width: 640px) {
+@media (max-width: 960px) {
   .header__inner { display: flex; gap: 10px; }
   .logo { font-size: 20px; gap: 7px; }
   .logo__icon { width: 28px; height: 28px; }
@@ -88,6 +88,8 @@
     gap: 0;
     z-index: 2;
     border-bottom: 1px solid var(--line);
+    max-height: calc(100dvh - var(--header-height));
+    overflow-y: auto;
   }
   .nav.menu--active { display: flex; }
   .nav__link { padding: 14px 0; font-size: 16px; }
