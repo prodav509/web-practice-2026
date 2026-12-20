@@ -1,20 +1,17 @@
 <!DOCTYPE html>
 <html lang="ru" class="page">
-
-@include('partials/head.html')
-
+<head>
+  @include('partials/head.html')
+</head>
 <body class="page__body">
-  <div class="site-container">
-    @include('partials/header.html')
-    <main class="main">
-      <picture>
-        <source srcset="img/cover.webp" type="image/webp">
-        <img loading="lazy" src="img/cover.jpg" class="image" width="300" height="300" alt="Обложка канала MaxGraph">
-      </picture>
-    </main>
-    @include('partials/footer.html')
-    <!-- @include('html/h1.html') пример include -->
-  </div>
+  @include('partials/header.html')
+  <main class="main">
+    @include('partials/hero.html')
+    @include('partials/promo.html')
+    @include('partials/advices.html')
+    @include('partials/reviews.html')
+    @include('partials/calendar.html')
+  </main>
+  @include('partials/footer.html')
 </body>
-
 </html>
